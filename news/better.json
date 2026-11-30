@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "posts": [
     {
       "id": "n-better-smart-water-management-buildings-water-saving-earthfokus-startup",
@@ -1254,6 +1254,39 @@
       "image": "https://img-cdn.publive.online/fit-in/1200x675/english-betterindia/media/media_files/2026/11/27/inspiring-seniors-foundation-2026-11-27-17-22-46.jpeg",
       "text": "Malti Jaiswal’s Inspiring Seniors Foundation helps retired professionals find purpose through volunteering, teaching and mentoring underprivileged children.",
       "color": "orange"
+    },
+    {
+      "id": "n-better-sumitra-gagrai-ekjut-mental-health-support-jharkhand-12851968",
+      "url": "https://thebetterindia.com/health-care/sumitra-gagrai-ekjut-mental-health-support-jharkhand-12851968",
+      "title": "After Losing Her Sister to Suicide, This Adivasi Woman Is Bringing Mental Health Support to 3 Lakh Villagers.",
+      "date": "2026-11-30",
+      "dateLabel": "November 30, 2026",
+      "author": "Arya Thakur",
+      "image": "https://img-cdn.publive.online/fit-in/1200x675/english-betterindia/media/media_files/2026/11/30/featured-img-2026-11-30-03-15-49.png",
+      "text": "Sumitra Gagrai and Ekjut provide mental health support in Jharkhand, helping villagers access treatment and challenging the stigma around mental illness.",
+      "color": "blue"
+    },
+    {
+      "id": "n-better-teacher-ali-asqar-arunachal-pradesh-school-education-the-better-india",
+      "url": "https://thebetterindia.com/impact/teacher-ali-asqar-arunachal-pradesh-school-education-the-better-india-impact-12846095",
+      "title": "When a Teacher Left Home To Teach Kids Near India-China Border, The Better India Readers Raised Rs 85K for His School.",
+      "date": "2026-11-30",
+      "dateLabel": "November 30, 2026",
+      "author": "Nishtha Kawrani",
+      "image": "https://img-cdn.publive.online/fit-in/1200x675/english-betterindia/media/media_files/2026/11/27/ali-asqar-m-2026-11-27-17-04-11.png",
+      "text": "Malayali teacher Ali Asqar M teaches children in remote Arunachal Pradesh. His story at The Better India inspired readers to contribute Rs 85,661 towards better school facilities.",
+      "color": "green"
+    },
+    {
+      "id": "n-better-vehicle-rooftop-air-purifier-wind-panel-aerobos-environmental",
+      "url": "https://thebetterindia.com/startup/vehicle-rooftop-air-purifier-wind-panel-aerobos-environmental-solutions-startup-12852354",
+      "title": "What If Your Bus Could Help Clean the Air? Meet the Startup Building Rooftop Purifiers.",
+      "date": "2026-11-30",
+      "dateLabel": "November 30, 2026",
+      "author": "Nishtha Kawrani",
+      "image": "https://img-cdn.publive.online/fit-in/1200x675/english-betterindia/media/media_files/2026/11/30/aerobos-2026-11-30-10-50-56.png",
+      "text": "An IIT Kanpur-incubated startup has developed a vehicle rooftop air purifier that uses wind and solar energy to filter pollutants and generate electricity.",
+      "color": "yellow"
     }
   ]
 }
