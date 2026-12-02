@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-02",
   "source": "https://unitedstates.github.io/congress-legislators/legislators-current.json",
   "people": [
     {
@@ -1453,6 +1453,16 @@
       "flag": "flags/sc.svg"
     },
     {
+      "date": "03-28",
+      "name": "Ashley Moody",
+      "role": "senate",
+      "partyLine": "Republican · Florida",
+      "office": "Senate",
+      "href": "fl.html#senate-ashley-moody",
+      "photo": "https://media-cldnry.s-nbcnews.com/image/upload/v7/firecracker/headshots/2026/FL_S00_R_A_MOODY.png",
+      "flag": "flags/fl.svg"
+    },
+    {
       "date": "03-29",
       "name": "Jasmine Crockett",
       "role": "house",
@@ -2733,6 +2743,16 @@
       "flag": "flags/oh.svg"
     },
     {
+      "date": "06-26",
+      "name": "Mark Tedford",
+      "role": "house",
+      "partyLine": "Republican · Oklahoma",
+      "office": "House district 1",
+      "href": "ok.html#district-1-mark-tedford",
+      "photo": "https://media-cldnry.s-nbcnews.com/image/upload/v7/firecracker/headshots/2026/OK_H01_R_M_TEDFORD.png",
+      "flag": "flags/ok.svg"
+    },
+    {
       "date": "06-27",
       "name": "Ashley Hinson",
       "role": "house",
@@ -2931,16 +2951,6 @@
       "href": "mi.html#district-8-kristen-mcdonald-rivet",
       "photo": "https://media-cldnry.s-nbcnews.com/image/upload/v7/firecracker/headshots/2026/MI_H08_D_K_MCDONALDRIVET.png",
       "flag": "flags/mi.svg"
-    },
-    {
-      "date": "07-11",
-      "name": "Alan Armstrong",
-      "role": "senate",
-      "partyLine": "Republican · Oklahoma",
-      "office": "Senate",
-      "href": "ok.html",
-      "photo": "https://unitedstates.github.io/images/congress/225x275/A000383.jpg",
-      "flag": "flags/ok.svg"
     },
     {
       "date": "07-11",
@@ -3541,6 +3551,16 @@
       "href": "tn.html#district-2-tim-burchett",
       "photo": "https://media-cldnry.s-nbcnews.com/image/upload/v7/firecracker/headshots/2026/TN_H02_R_T_BURCHETT.png",
       "flag": "flags/tn.svg"
+    },
+    {
+      "date": "08-25",
+      "name": "Jon Husted",
+      "role": "senate",
+      "partyLine": "Republican · Ohio",
+      "office": "Senate",
+      "href": "oh.html#senate-jon-husted",
+      "photo": "https://media-cldnry.s-nbcnews.com/image/upload/v7/firecracker/headshots/2026/OH_S00_R_J_HUSTED.png",
+      "flag": "flags/oh.svg"
     },
     {
       "date": "08-27",
@@ -5044,16 +5064,6 @@
     },
     {
       "date": "12-04",
-      "name": "Kevin Hern",
-      "role": "house",
-      "partyLine": "Republican · Oklahoma",
-      "office": "House district 1",
-      "href": "ok.html#senate-kevin-hern",
-      "photo": "https://media-cldnry.s-nbcnews.com/image/upload/v7/firecracker/headshots/2026/OK_S00_R_K_HERN.png",
-      "flag": "flags/ok.svg"
-    },
-    {
-      "date": "12-04",
       "name": "Nancy Mace",
       "role": "house",
       "partyLine": "Republican · South Carolina",
@@ -5061,6 +5071,16 @@
       "href": "sc.html",
       "photo": "https://unitedstates.github.io/images/congress/225x275/M000194.jpg",
       "flag": "flags/sc.svg"
+    },
+    {
+      "date": "12-04",
+      "name": "Kevin Hern",
+      "role": "senate",
+      "partyLine": "Republican · Oklahoma",
+      "office": "Senate",
+      "href": "ok.html#senate-kevin-hern",
+      "photo": "https://media-cldnry.s-nbcnews.com/image/upload/v7/firecracker/headshots/2026/OK_S00_R_K_HERN.png",
+      "flag": "flags/ok.svg"
     },
     {
       "date": "12-05",
