@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "posts": [
     {
       "id": "n-better-smart-water-management-buildings-water-saving-earthfokus-startup",
@@ -1738,6 +1738,17 @@
       "image": "https://img-cdn.publive.online/fit-in/1200x675/english-betterindia/media/media_files/2026/12/07/6-2026-12-07-17-37-01.png",
       "text": "Explore the history of Goan crochet, its connection to traditional weddings and how Goa’s bid for a GI tag could benefit generations of women artisans.",
       "color": "orange"
+    },
+    {
+      "id": "n-better-air-quality-monitors-pm25-pm10-aqi-pollution-control-expert-opnion",
+      "url": "https://thebetterindia.com/innovation/air-quality-monitors-pm25-pm10-aqi-pollution-control-expert-opnion-12873431",
+      "title": "How Much Can You Trust the AQI on Your Phone? A Scientist Explains How Pollution Is Measured.",
+      "date": "2026-12-08",
+      "dateLabel": "December 8, 2026",
+      "author": "Nishtha Kawrani",
+      "image": "https://img-cdn.publive.online/fit-in/1200x675/english-betterindia/media/media_files/2026/12/07/air-pollution-2026-12-07-17-42-24.png",
+      "text": "How do air quality monitors measure PM2.5, PM10 and harmful gases? A CSTEP expert explains the science behind AQI readings and sensor accuracy.",
+      "color": "pink"
     }
   ]
 }
