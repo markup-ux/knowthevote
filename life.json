@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-02T03:06:05Z",
+  "updated": "2026-12-08T18:48:43Z",
   "source": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=EMM_EPMR_PTE_NUS_DPG&f=W",
   "gasLive": {
     "year": 2026,
-    "month": "November 30",
-    "value": 3.505,
-    "ago": 2.985,
-    "unit": "per gallon, week of November 30",
-    "label": "November 30, 2026",
-    "what": "Energy Information Administration weekly U.S. retail price for regular gasoline, $3.50 for the week of November 30, 2026. This is the latest week in the file. It is not a full-year average. The bar runs from $0 to $5. The tick is $2.98, about a year earlier.",
+    "month": "December 7",
+    "value": 3.464,
+    "ago": 2.94,
+    "unit": "per gallon, week of December 7",
+    "label": "December 7, 2026",
+    "what": "Energy Information Administration weekly U.S. retail price for regular gasoline, $3.46 for the week of December 7, 2026. This is the latest week in the file. It is not a full-year average. The bar runs from $0 to $5. The tick is $2.94, about a year earlier.",
     "href": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=EMM_EPMR_PTE_NUS_DPG&f=W",
     "name": "EIA weekly U.S. regular gasoline"
   },
