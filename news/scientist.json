@@ -1,4 +1,16 @@
 {
-  "updated": "",
-  "issues": []
+  "updated": "2026-12-10",
+  "issues": [
+    {
+      "id": "n-january-february-2027",
+      "label": "January–February 2027",
+      "year": 2027,
+      "number": 1,
+      "volume": 115,
+      "url": "https://www.americanscientist.org/magazine/issues/2027/january-february",
+      "image": "https://www.americanscientist.org/sites/americanscientist.org/files/2027-115-1-cover-natural.jpg",
+      "pieces": "\"Reconstructing a Leviathan,\" Nick Pyenson. \"A New Target for Women’s Health,\" Johann E. Gudjonsson, Ashley Bartell, and Olesya Plazyo. \"The Legacy of the Swift Observatory,\" Mary Ogborn.",
+      "color": "red"
+    }
+  ]
 }
