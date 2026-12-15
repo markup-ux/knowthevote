@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "posts": [
     {
       "id": "n-nyle-7525937121682206720",
@@ -330,6 +330,17 @@
       "text": "The note is on LinkedIn.",
       "meta": "",
       "color": "purple"
+    },
+    {
+      "id": "n-nyle-7538452805540458496",
+      "url": "https://www.linkedin.com/posts/nyle-africa_africaninvestment-emergingmarkets-diasporainvesting-activity-7538452805540458496-INid",
+      "title": "In a new ‘Ask An Investor’ interview with TechCabal, our founder Kanessa Muluneh shares why we’re looking beyond the.",
+      "date": "2026-12-15",
+      "dateLabel": "December 15, 2026",
+      "image": "https://media.licdn.com/dms/image/v2/D5622AQHUXDpRHkLGkg/feedshare-shrink_1280/B56aJz.4kvKAAI-/0/1797242194440?e=2147483647&v=beta&t=DNS8XyAhj5yCnF9CJ8Ejrqn2mGzrY5ttfEsrhXHifBg",
+      "text": "In the first half of 2026, 33% of the $1.44 billion raised by African startups went to fintech. Meanwhile, the IFC estimates Africa’s SME financing gap at more than $331 billion, leaving manufacturers, food processors, and consumer brands fighting for the capital they need to scale.",
+      "meta": "40 reactions",
+      "color": "pink"
     }
   ]
 }
