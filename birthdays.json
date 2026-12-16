@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "source": "https://unitedstates.github.io/congress-legislators/legislators-current.json",
   "people": [
     {
@@ -3553,16 +3553,6 @@
       "flag": "flags/tn.svg"
     },
     {
-      "date": "08-25",
-      "name": "Jon Husted",
-      "role": "senate",
-      "partyLine": "Republican · Ohio",
-      "office": "Senate",
-      "href": "oh.html#senate-jon-husted",
-      "photo": "https://media-cldnry.s-nbcnews.com/image/upload/v7/firecracker/headshots/2026/OH_S00_R_J_HUSTED.png",
-      "flag": "flags/oh.svg"
-    },
-    {
       "date": "08-27",
       "name": "Mary Miller",
       "role": "house",
@@ -4711,6 +4701,16 @@
       "href": "nv.html#district-3-susie-lee",
       "photo": "https://media-cldnry.s-nbcnews.com/image/upload/v7/firecracker/headshots/2026/NV_H03_D_S_LEE.png",
       "flag": "flags/nv.svg"
+    },
+    {
+      "date": "11-09",
+      "name": "Sherrod Brown",
+      "role": "senate",
+      "partyLine": "Democratic · Ohio",
+      "office": "Senate",
+      "href": "oh.html#senate-sherrod-brown",
+      "photo": "https://media-cldnry.s-nbcnews.com/image/upload/v7/firecracker/headshots/2026/OH_S00_D_S_BROWN.png",
+      "flag": "flags/oh.svg"
     },
     {
       "date": "11-11",
