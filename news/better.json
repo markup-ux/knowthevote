@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "posts": [
     {
       "id": "n-better-smart-water-management-buildings-water-saving-earthfokus-startup",
@@ -2585,6 +2585,39 @@
       "image": "https://img-cdn.publive.online/fit-in/1200x675/english-betterindia/media/media_files/2026/12/22/dhruva-space-2026-12-22-18-20-58.png",
       "text": "Discover how Sanjay Nekkanti’s Dhruva Space in Hyderabad is building satellite technology to help India manage disasters and monitor climate change.",
       "color": "red"
+    },
+    {
+      "id": "n-better-ekosight-portable-soil-testing-kit-farmers-12933653",
+      "url": "https://thebetterindia.com/farming/ekosight-portable-soil-testing-kit-farmers-12933653",
+      "title": "This Duo’s 1-Hour Soil Test Is Helping 20000+ Farmers Know Which Fertilisers Their Crops Need.",
+      "date": "2026-12-23",
+      "dateLabel": "December 23, 2026",
+      "author": "Raajwrita Dutta",
+      "image": "https://img-cdn.publive.online/fit-in/1200x675/english-betterindia/media/media_files/2026/12/21/portable-soil-testing-kit-for-farmers-2026-12-21-18-14-07.png",
+      "text": "Using Ekosight’s portable soil testing kit, farmers can get soil tests and crop-specific fertiliser advice for around Rs 500 through local operators.",
+      "color": "purple"
+    },
+    {
+      "id": "n-better-anini-arunachal-northeast-first-astro-tourism-observatory-12938589",
+      "url": "https://thebetterindia.com/conservation/nature/anini-arunachal-northeast-first-astro-tourism-observatory-12938589",
+      "title": "At 2,000 Metres, This Arunachal Pradesh Observatory Is Bringing the Stars Closer to Visitors.",
+      "date": "2026-12-23",
+      "dateLabel": "December 23, 2026",
+      "author": "Sriroopa Dutta",
+      "image": "https://img-cdn.publive.online/fit-in/1200x675/english-betterindia/media/media_files/2026/12/23/feature-50-2026-12-23-10-04-18.png",
+      "text": "Anini in Arunachal's Dibang Valley now has Northeast India's first astro-tourism observatory. See what visitors can spot and what it means for locals.",
+      "color": "blue"
+    },
+    {
+      "id": "n-better-how-bees-improve-mustard-crop-yield-india-pollination-12939402",
+      "url": "https://thebetterindia.com/wildlife/how-bees-improve-mustard-crop-yield-india-pollination-12939402",
+      "title": "Mustard Yield in Winter: Why Protecting Bees Should Be Part of India’s Farming Practices.",
+      "date": "2026-12-23",
+      "dateLabel": "December 23, 2026",
+      "author": "Sriroopa Dutta",
+      "image": "https://img-cdn.publive.online/fit-in/1200x675/english-betterindia/media/media_files/2026/12/23/feature-52-2026-12-23-13-50-05.png",
+      "text": "India's mustard harvest could benefit from bees. A 2026 study across 12 farms in Bankura, West Bengal, found that native stingless bees can improve mustard seed yields. Discover what the research reveals about pollination and farming.",
+      "color": "green"
     }
   ]
 }
