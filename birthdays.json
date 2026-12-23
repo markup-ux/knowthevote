@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "source": "https://unitedstates.github.io/congress-legislators/legislators-current.json",
   "people": [
     {
@@ -4963,16 +4963,6 @@
       "flag": "flags/ny.svg"
     },
     {
-      "date": "11-25",
-      "name": "Jimmy Gomez",
-      "role": "house",
-      "partyLine": "Democratic · California",
-      "office": "House district 34",
-      "href": "ca.html#district-34-jimmy-gomez",
-      "photo": "https://media-cldnry.s-nbcnews.com/image/upload/v7/firecracker/headshots/2026/CA_H34_D_J_GOMEZ.png",
-      "flag": "flags/ca.svg"
-    },
-    {
       "date": "11-26",
       "name": "Summer Lee",
       "role": "house",
@@ -5211,16 +5201,6 @@
       "href": "wa.html#district-5-michael-baumgartner",
       "photo": "https://media-cldnry.s-nbcnews.com/image/upload/v7/firecracker/headshots/2026/WA_H05_R_M_BAUMGARTNER.png",
       "flag": "flags/wa.svg"
-    },
-    {
-      "date": "12-15",
-      "name": "Lauren Boebert",
-      "role": "house",
-      "partyLine": "Republican · Colorado",
-      "office": "House district 4",
-      "href": "co.html#district-4-lauren-boebert",
-      "photo": "https://media-cldnry.s-nbcnews.com/image/upload/v7/firecracker/headshots/2026/CO_H04_R_L_BOEBERT.png",
-      "flag": "flags/co.svg"
     },
     {
       "date": "12-15",
