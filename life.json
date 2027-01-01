@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T20:11:40Z",
+  "updated": "2027-01-01T07:17:51Z",
   "source": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=EMM_EPMR_PTE_NUS_DPG&f=W",
   "gasLive": {
     "year": 2026,
@@ -47,7 +47,8 @@
     "2022": 3.951,
     "2023": 3.519,
     "2024": 3.304,
-    "2025": 3.097
+    "2025": 3.097,
+    "2026": 3.825
   },
   "spend": {
     "2025": 81905,
